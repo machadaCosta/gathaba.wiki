@@ -1,4 +1,4 @@
-# gathaba_sarvaca
+# gathaba
 This project is about a client for Github Service.
 
 Dans le cadre du cours BDD Client, dispensé au LP DAM, l'application GatHaba a été développé. Elle utilise les libraries Retrofit et Realm afin d'afficher la liste des répertoires d'un ou plusieurs utilisateurs. 
